@@ -16,7 +16,7 @@ class BooksController < ApplicationController
     end
   end
 
-  def show 
+  def show
     @book = Book.find(params[:id])
   end
 
@@ -29,7 +29,7 @@ class BooksController < ApplicationController
     if @book.update(book_params)
       flash[:notice] = "Book was successfully updated"
       redirect_to book_path(@book.id)
-    else 
+    else
       render :edit
     end
   end
